@@ -1,5 +1,7 @@
 # Project
 
+> **Retirement notice:** The Word-Add-in-AI-Assistant and Word-Add-in-AIGC sample add-ins will be retired in March 2027. They will no longer work after retirement. Please plan to transition away from them before then.
+
 > This repo has been populated by an initial template to help get you started. Please
 > make sure to update the content to build a great experience for community-building.
 
