@@ -1,5 +1,7 @@
 # Create a Word Add-in that produces content
 
+> **Retirement notice:** This add-in will be retired in March 2027. It will no longer work after retirement. Please plan to transition away from it before then.
+
 [![Node.js build](https://github.com/microsoftgraph/msgraph-training-office-addin/actions/workflows/node.js.yml/badge.svg)](https://github.com/microsoftgraph/msgraph-training-office-addin/actions/workflows/node.js.yml) ![License.](https://img.shields.io/badge/license-MIT-green.svg)
 
 This sample shows a practical Word Add-in with content insertion features, utilizing either AI or predefined content. 
